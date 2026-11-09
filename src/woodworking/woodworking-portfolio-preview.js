@@ -20,7 +20,7 @@ const Project = ({project}) => (
         {
           project.links.map((pair,i) => (
             <div key={i} className="button">
-              <a href={"/woodworking/" + pair.link} target="_blank">
+              <a href={process.env.PUBLIC_URL + "/woodworking/" + pair.link} target="_blank">
                 {pair.title}
               </a>
             </div>

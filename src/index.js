@@ -8,7 +8,7 @@ import * as serviceWorker from './serviceWorker';
 const domNode = document.getElementById('root');
 const root = createRoot(domNode);
 root.render(
-	<Router basename={process.env.PUBLIC_URL}>
+	<Router>
 		<App />
 	</Router>
 );
