@@ -18,3 +18,113 @@ body {
   margin: 0;
 }
 
+
+// ---------- Phone tweaks (desktop and tablet are unaffected) ----------
+@media #{$phone} {
+  .body-part {
+    margin-left: 16px;
+    margin-right: 16px;
+    margin-top: 72px; // matches compact fixed header
+  }
+
+  .body-part .section-title {
+    padding: 8px 0;
+    margin-top: 20px;
+    font-size: 22px;
+  }
+
+  // drop the extra 20px inset so text uses the full width
+  .research-section .publication_preview,
+  .demo-section .demos,
+  .awards-section .awards,
+  .teaching-section .teaching,
+  .conference-attendance-info {
+    margin-left: 0;
+    margin-right: 0;
+  }
+
+  .about-container {
+    img {
+      margin-top: 16px;
+      height: 160px;
+      width: 160px;
+    }
+
+    .self-description-container {
+      width: 100%;
+      margin: 0;
+      font-size: 15px;
+      line-height: 1.5;
+    }
+
+    .self-description-container .news {
+      font-size: 14px;
+
+      .news-toggle {
+        font-size: 13px;
+        padding: 6px 0;
+      }
+    }
+  }
+
+  .research-section .publication_preview {
+    font-size: 15px;
+    line-height: 1.5;
+
+    .thumbnail {
+      margin-top: 24px;
+
+      img {
+        max-width: 100%;
+        border-radius: 4px;
+      }
+    }
+
+    .descriptions {
+      margin-top: 10px;
+
+      .description {
+        margin-top: 10px;
+      }
+
+      .links {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+
+        a {
+          margin: 0;
+          padding: 6px 12px;
+          white-space: nowrap;
+        }
+      }
+    }
+  }
+
+  // smaller thumbnails for the compact Additional Publications list
+  .research-section .additional-publications .publication_preview {
+    font-size: 14px;
+
+    .thumbnail img {
+      max-width: 160px;
+    }
+  }
+
+  .demo-section .demos,
+  .awards-section .awards,
+  .teaching-section .teaching,
+  .conference-attendance-info {
+    font-size: 15px;
+    line-height: 1.5;
+  }
+
+  .demo-section .demos .demo-preview .links a {
+    display: inline-block;
+    padding: 2px 8px;
+    white-space: nowrap;
+  }
+
+  .teaching-section .teaching .preview .descriptions ul {
+    padding-left: 20px;
+  }
+}

@@ -15,6 +15,7 @@ nav {
 
   padding: 10px 5%;
   box-sizing: border-box;
+  z-index: 10;
 
   .navigation {
     display: flex;
@@ -153,6 +154,55 @@ nav {
   @media #{$laptop} {
     padding-left: 15%;
     padding-right: 15%;
+  }
+}
+
+// Phone: compact two-row header (name + icons, then menu).
+// Skips the woodworking pages' nav.navbar, which has its own styles.
+nav:not(.navbar) {
+  @media #{$phone} {
+    display: grid;
+    grid-template-columns: 1fr auto;
+    grid-template-areas:
+      "name info"
+      "menu menu";
+    align-items: center;
+    row-gap: 4px;
+    padding: 8px 16px 6px;
+
+    .navigation {
+      display: contents;
+
+      .name-brand {
+        grid-area: name;
+        margin: 0;
+      }
+
+      .menu {
+        grid-area: menu;
+
+        button, a {
+          margin-right: 0;
+          margin-bottom: 0;
+          padding: 4px 16px 4px 0;
+          font-size: 15px;
+        }
+      }
+    }
+
+    .info {
+      grid-area: info;
+      width: auto;
+      height: auto;
+      margin-top: 0;
+      justify-content: flex-end;
+      align-items: center;
+
+      div {
+        margin: 0 0 0 14px;
+        line-height: 0;
+      }
+    }
   }
 }
 
