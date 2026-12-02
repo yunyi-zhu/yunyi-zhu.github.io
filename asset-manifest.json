@@ -1,7 +1,7 @@
 {
   "files": {
-    "main.css": "/static/css/main.25114551.css",
-    "main.js": "/static/js/main.a272873c.js",
+    "main.css": "/static/css/main.7ebbef5b.css",
+    "main.js": "/static/js/main.5d866ff2.js",
     "static/media/chromolcd.gif": "/static/media/chromolcd.4c4f23bbe36a2989760c.gif",
     "static/media/lenticularobjects.gif": "/static/media/lenticularobjects.a5645fce9361d8cd2992.gif",
     "static/media/lonestar.png": "/static/media/lonestar.69a99fddd1c28791034e.png",
@@ -34,14 +34,14 @@
     "static/media/lenticular-thumbnail.jpeg": "/static/media/lenticular-thumbnail.8cbf78ab7cab7206b975.jpeg",
     "static/media/tangimap.png": "/static/media/tangimap.0fe549a35b72ed89b1ae.png",
     "static/media/github.svg": "/static/media/github.0ec844e470fd65f8f52f608c8aa97ddb.svg",
-    "static/media/linkedin.svg": "/static/media/linkedin.7defd339fd92d3e5fa034b24a5f10ed6.svg",
     "index.html": "/index.html",
+    "static/media/linkedin.svg": "/static/media/linkedin.7defd339fd92d3e5fa034b24a5f10ed6.svg",
     "static/media/googlescholar.svg": "/static/media/googlescholar.edcabbc918871ca78570b1c74ef97500.svg",
-    "main.25114551.css.map": "/static/css/main.25114551.css.map",
-    "main.a272873c.js.map": "/static/js/main.a272873c.js.map"
+    "main.7ebbef5b.css.map": "/static/css/main.7ebbef5b.css.map",
+    "main.5d866ff2.js.map": "/static/js/main.5d866ff2.js.map"
   },
   "entrypoints": [
-    "static/css/main.25114551.css",
-    "static/js/main.a272873c.js"
+    "static/css/main.7ebbef5b.css",
+    "static/js/main.5d866ff2.js"
   ]
 }
