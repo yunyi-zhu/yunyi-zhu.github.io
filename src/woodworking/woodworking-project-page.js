@@ -4,8 +4,8 @@ import Footer from './woodworking-footer';
 import { useParams } from 'react-router-dom'
 import { Link } from 'react-router-dom';
 
-import OneShoeBox from './woodworking-pages/1_shoe-box.mdx';
-import TwoShoeRack from './woodworking-pages/2_shoe-rack.mdx';
+import OneShoeBox from './woodworking-pages/1_shoe-box';
+import TwoShoeRack from './woodworking-pages/2_shoe-rack';
 
 const links = {
   "1_shoe-box": <OneShoeBox />,
