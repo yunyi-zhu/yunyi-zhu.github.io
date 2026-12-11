@@ -69,17 +69,6 @@ $desktop: "screen and (min-width : 1281px)";
   }
 }
 
-@mixin link-woodworking() {
-  color: $textColor;
-  text-decoration: none;
-  border-bottom: 1px dotted $lineColor;
-
-  &:hover {
-    color: $textColor;
-    border-bottom: 1.5px solid $textColor;
-  }
-}
-
 .body-part {
   // Mobile first - start with mobile styles
   margin-left: 5%;

@@ -158,7 +158,6 @@ nav {
 }
 
 // Phone: compact two-row header (name + icons, then menu).
-// Skips the woodworking pages' nav.navbar, which has its own styles.
 nav:not(.navbar) {
   @media #{$phone} {
     display: grid;
