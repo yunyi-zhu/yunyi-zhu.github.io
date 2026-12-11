@@ -45,5 +45,5 @@ npm run deploy
 - GitHub: a repo with Pages enabled is served at `https://yunyi-zhu.github.io/<repo-name>/` on its own, so nothing is copied into this repo
 - CSAIL: add a line to `PROJECTS` in `deploy-csail.sh` (subfolder, local checkout, build command, publish folder)
 - The project must build with relative asset paths (Vite: `base: './'`)
-- Current: `aquarium-simulator` from `../fishtank`, `woodworking` from `../woodworking` (plain HTML, no build)
+- Current: `aquarium-simulator` from `../fishtank`, `woodworking` from `../woodworking` and `tile-generation` from `../tile-generation` (both plain HTML, no build)
 - Old `/#/woodworking/...` links are redirected to `/woodworking/...` in `src/index.js`

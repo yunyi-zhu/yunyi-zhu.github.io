@@ -20,6 +20,7 @@ OUT="$HERE/build-csail"
 PROJECTS=(
   "aquarium-simulator|$HERE/../fishtank|npm run build|dist"
   "woodworking|$HERE/../woodworking||."
+  "tile-generation|$HERE/../tile-generation||."
 )
 
 echo "==> Building React site with relative paths"
