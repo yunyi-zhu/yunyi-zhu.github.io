@@ -1,21 +1,19 @@
 {
   "files": {
-    "main.css": "/static/css/main.7ebbef5b.css",
-    "main.js": "/static/js/main.79fe87f1.js",
+    "main.css": "/static/css/main.144bdf84.css",
+    "main.js": "/static/js/main.5c599f44.js",
     "static/media/chromolcd.gif": "/static/media/chromolcd.4c4f23bbe36a2989760c.gif",
     "static/media/lenticularobjects.gif": "/static/media/lenticularobjects.a5645fce9361d8cd2992.gif",
     "static/media/lonestar.png": "/static/media/lonestar.69a99fddd1c28791034e.png",
     "static/media/fibercircuits.gif": "/static/media/fibercircuits.c19172b03ebd2af8ea33.gif",
     "static/media/portachrome.gif": "/static/media/portachrome.21479427a3f638aac04a.gif",
     "static/media/clevr.png": "/static/media/clevr.5481891d5396980030e2.png",
-    "static/media/2_shoe-rack.jpg": "/static/media/2_shoe-rack.461e689ba52bc33546f5.jpg",
     "static/media/enlightenment-vest.jpg": "/static/media/enlightenment-vest.9df5803f687e4cccd8b6.jpg",
     "static/media/3dprint-textile.jpg": "/static/media/3dprint-textile.3e3b166e3aa915585e94.jpg",
     "static/media/mosaic-stool.jpg": "/static/media/mosaic-stool.c6a8b3b2b07d7fe69923.jpg",
     "static/media/enlightenment-vest-2.jpg": "/static/media/enlightenment-vest-2.83c96ff7d151b081945a.jpg",
     "static/media/shape-grammar-origami.jpg": "/static/media/shape-grammar-origami.b3de8d7b13bd08113eea.jpg",
     "static/media/bus-stop.png": "/static/media/bus-stop.752da42ce530ce9835e2.png",
-    "static/media/1_shoe-box.jpg": "/static/media/1_shoe-box.bef591ba10795c9a80b8.jpg",
     "static/media/tactstyle.png": "/static/media/tactstyle.1bff304f87391a248390.png",
     "static/media/catology.png": "/static/media/catology.3c686484dab2c38c747a.png",
     "static/media/shaper-sketch.png": "/static/media/shaper-sketch.3d05553b23e8cd785599.png",
@@ -37,11 +35,11 @@
     "index.html": "/index.html",
     "static/media/linkedin.svg": "/static/media/linkedin.7defd339fd92d3e5fa034b24a5f10ed6.svg",
     "static/media/googlescholar.svg": "/static/media/googlescholar.edcabbc918871ca78570b1c74ef97500.svg",
-    "main.7ebbef5b.css.map": "/static/css/main.7ebbef5b.css.map",
-    "main.79fe87f1.js.map": "/static/js/main.79fe87f1.js.map"
+    "main.144bdf84.css.map": "/static/css/main.144bdf84.css.map",
+    "main.5c599f44.js.map": "/static/js/main.5c599f44.js.map"
   },
   "entrypoints": [
-    "static/css/main.7ebbef5b.css",
-    "static/js/main.79fe87f1.js"
+    "static/css/main.144bdf84.css",
+    "static/js/main.5c599f44.js"
   ]
 }
